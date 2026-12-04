@@ -121,8 +121,12 @@ if [[ "$READY" -eq 1 ]]; then
   echo "  Press Ctrl+C to stop both servers."
   echo ""
 
-  if [[ "$OPEN_BROWSER" -eq 1 ]] && [[ -n "${DISPLAY:-}${WAYLAND_DISPLAY:-}" ]] && command -v xdg-open >/dev/null 2>&1; then
-    xdg-open "http://127.0.0.1:5173" >/dev/null 2>&1 &
+  if [[ "$OPEN_BROWSER" -eq 1 ]]; then
+    if [[ "${OSTYPE:-}" == darwin* ]] && command -v open >/dev/null 2>&1; then
+      open "http://127.0.0.1:5173" >/dev/null 2>&1 &
+    elif [[ -n "${DISPLAY:-}${WAYLAND_DISPLAY:-}" ]] && command -v xdg-open >/dev/null 2>&1; then
+      xdg-open "http://127.0.0.1:5173" >/dev/null 2>&1 &
+    fi
   fi
 else
   echo "Warning: Timed out waiting for servers to respond; check output above."
