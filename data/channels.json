@@ -1,0 +1,398 @@
+[
+  {
+    "channel_id": "UCm5U4zqpahzyNXBv5ZT51Jw",
+    "handle": "@MosfilmRuOfficial",
+    "name": "Mosfilm",
+    "region": "RU",
+    "crawl_mode": "playlists",
+    "fallback_to_uploads": true,
+    "playlist_keywords": ["full movie", "english subtitles", "полный фильм", "фильмы", "cinema", "classic"]
+  },
+  {
+    "channel_id": "UC8IHAQMuiJdY6ALuhG7iU8Q",
+    "handle": "@FilmRiseMovies",
+    "name": "FilmRise Movies",
+    "region": "US",
+    "crawl_mode": "playlists",
+    "fallback_to_uploads": true,
+    "playlist_keywords": ["full movie", "full movies", "free movie", "feature"]
+  },
+  {
+    "channel_id": "UCVFYikepF-avelvuIaQ_lHA",
+    "handle": "@Popcornflix",
+    "name": "Popcornflix",
+    "region": "US",
+    "crawl_mode": "playlists",
+    "fallback_to_uploads": true,
+    "playlist_keywords": ["full movie", "feature film", "watch free"]
+  },
+  {
+    "channel_id": "UCpHaAKu74UHvcYCi2g_PvBQ",
+    "handle": "@ShoutStudios",
+    "name": "Shout! Factory TV",
+    "region": "US",
+    "crawl_mode": "playlists",
+    "fallback_to_uploads": true,
+    "playlist_keywords": ["full movie", "complete film", "feature"]
+  },
+  {
+    "channel_id": "UCEKWXRsfUHkan-D_ljU8Asw",
+    "handle": "@rajshri",
+    "name": "Rajshri",
+    "region": "IN",
+    "crawl_mode": "playlists",
+    "fallback_to_uploads": true,
+    "playlist_keywords": ["full movie", "hindi movie", "complete film", "bollywood"]
+  },
+  {
+    "channel_id": "UCF1JIbMUs6uqoZEY1Haw0GQ",
+    "handle": "@Shemaroo",
+    "name": "Shemaroo",
+    "region": "IN",
+    "crawl_mode": "playlists",
+    "fallback_to_uploads": true,
+    "playlist_keywords": ["full movie", "hindi movie", "bollywood", "complete film"]
+  },
+  {
+    "channel_id": "UCBOmfqgTZi7yDp4-3Lr_3lA",
+    "handle": "@shemaroomovies",
+    "name": "Shemaroo Movies",
+    "region": "IN",
+    "crawl_mode": "playlists",
+    "fallback_to_uploads": true,
+    "playlist_keywords": ["full movie", "bollywood", "hindi movie", "feature"]
+  },
+  {
+    "channel_id": "UCyoXW-Dse7fURq30EWl_CUA",
+    "handle": "@GoldminesTelefilms",
+    "name": "Goldmines",
+    "region": "IN",
+    "crawl_mode": "playlists",
+    "fallback_to_uploads": true,
+    "playlist_keywords": ["full movie", "hindi dubbed", "south movie", "feature"]
+  },
+  {
+    "channel_id": "UCvH6u_Qzn5RQdz9W198umDw",
+    "handle": "@KoreanFilm",
+    "name": "Korean Classic Film",
+    "region": "KR",
+    "crawl_mode": "playlists",
+    "fallback_to_uploads": true,
+    "playlist_keywords": ["full movie", "전체영화", "classic film", "english sub"]
+  },
+  {
+    "channel_id": "UCOnJSBokmF9Zvmj8T3NnUiw",
+    "handle": "@DEFAFilmwelt",
+    "name": "DEFA Filmwelt",
+    "region": "DE",
+    "crawl_mode": "playlists",
+    "fallback_to_uploads": true,
+    "playlist_keywords": ["ganzer film", "spielfilm", "full movie", "feature"]
+  },
+  {
+    "channel_id": "UC2u3R3pjOiPZu4LtTlKkxdw",
+    "handle": "@MaverickMovies",
+    "name": "Maverick Movies",
+    "region": "US",
+    "crawl_mode": "playlists",
+    "fallback_to_uploads": true,
+    "playlist_keywords": ["full movie", "free movie", "complete film"]
+  },
+  {
+    "channel_id": "UCs56ffejFhWlCvlvRIdpb9Q",
+    "handle": "@StarStudiosPremiere",
+    "name": "Star Studios Premiere",
+    "region": "IN",
+    "crawl_mode": "uploads_fallback",
+    "fallback_to_uploads": true,
+    "playlist_keywords": ["full movie", "full hindi movie", "complete film", "feature"]
+  },
+  {
+    "channel_id": "UCGBzBkV-MinlBvHBzZawfLQ",
+    "handle": "@MovieCentral",
+    "name": "Movie Central",
+    "region": "US",
+    "crawl_mode": "uploads_fallback",
+    "fallback_to_uploads": true,
+    "playlist_keywords": ["full movie", "free movie", "action movie", "thriller"]
+  },
+  {
+    "channel_id": "UCh4JH8axA_jUjB8YoRnm0cg",
+    "handle": "@Moviedome",
+    "name": "Moviedome",
+    "region": "GB",
+    "crawl_mode": "uploads_fallback",
+    "fallback_to_uploads": true,
+    "playlist_keywords": ["full movie", "ganzer film", "free movie"]
+  },
+  {
+    "channel_id": "UCE_0zvmu1pMYZAgqyjW6qsQ",
+    "handle": "@BigtimeFreeMovies",
+    "name": "Bigtime Free Movies",
+    "region": "US",
+    "crawl_mode": "uploads_fallback",
+    "fallback_to_uploads": true,
+    "playlist_keywords": ["full movie", "free movie", "feature"]
+  },
+  {
+    "channel_id": "UCyJYCQ6WaEMhdZAuPo799bA",
+    "handle": "@GrjngoWesternMovies",
+    "name": "Grjngo Western Movies",
+    "region": "US",
+    "crawl_mode": "uploads_fallback",
+    "fallback_to_uploads": true,
+    "playlist_keywords": ["western", "full movie", "free movie"]
+  },
+  {
+    "channel_id": "UCOwzRfgVa2VkvdPEM1XVW4Q",
+    "handle": "@FlickVault",
+    "name": "Flick Vault",
+    "region": "GB",
+    "crawl_mode": "uploads_fallback",
+    "fallback_to_uploads": true,
+    "playlist_keywords": ["full movie", "free movie", "hd movie"]
+  },
+  {
+    "channel_id": "UCJuyiB0GT9-q92gC_M3XLpg",
+    "handle": "@IndieRightsMoviesForFree",
+    "name": "Indie Rights Movies",
+    "region": "US",
+    "crawl_mode": "uploads_fallback",
+    "fallback_to_uploads": true,
+    "playlist_keywords": ["full movie", "indie movie", "free movie"]
+  },
+  {
+    "channel_id": "UCycDFnpMeWzaITQSD1dWsOA",
+    "handle": "@CultCinemaClassics",
+    "name": "Cult Cinema Classics",
+    "region": "US",
+    "crawl_mode": "uploads_fallback",
+    "fallback_to_uploads": true,
+    "playlist_keywords": ["full movie", "classic movie", "cult"]
+  },
+  {
+    "channel_id": "UCE34fwgW7kWr7tc7YiOWtRw",
+    "handle": "@PizzaFlix",
+    "name": "PizzaFlix",
+    "region": "US",
+    "crawl_mode": "uploads_fallback",
+    "fallback_to_uploads": true,
+    "playlist_keywords": ["full movie", "classic", "noir", "sci-fi"]
+  },
+  {
+    "channel_id": "UCPZkYpT5XIUou8sV8zk-3jQ",
+    "handle": "@RetroCrush",
+    "name": "RetroCrush",
+    "region": "US",
+    "crawl_mode": "uploads_fallback",
+    "fallback_to_uploads": true,
+    "playlist_keywords": ["full movie", "anime movie", "feature"]
+  },
+  {
+    "channel_id": "UCkL074VkFaNIJuhRa7TUEEQ",
+    "handle": "@MidnightPulp",
+    "name": "Midnight Pulp",
+    "region": "US",
+    "crawl_mode": "uploads_fallback",
+    "fallback_to_uploads": true,
+    "playlist_keywords": ["full movie", "horror", "action", "cult"]
+  },
+  {
+    "channel_id": "UCHi9aY-Fv7rvllbCCA78W3Q",
+    "handle": "@FullMoonFeatures",
+    "name": "Full Moon Features",
+    "region": "US",
+    "crawl_mode": "playlists",
+    "fallback_to_uploads": true,
+    "playlist_keywords": ["full movie", "free movie", "feature"]
+  },
+  {
+    "channel_id": "UCeihXBww7ckKsKDF3JX13gA",
+    "handle": "@NFB",
+    "name": "National Film Board of Canada",
+    "region": "CA",
+    "crawl_mode": "playlists",
+    "fallback_to_uploads": true,
+    "playlist_keywords": ["feature", "documentary", "full film", "full movie"]
+  },
+  {
+    "channel_id": "UC3ar28GS6o1p0m_wabfk2zw",
+    "handle": "@PenMovies",
+    "name": "Pen Movies",
+    "region": "IN",
+    "crawl_mode": "playlists",
+    "fallback_to_uploads": true,
+    "playlist_keywords": ["full movie", "hindi movie", "south movie", "bollywood"]
+  },
+  {
+    "channel_id": "UCYauDsl-rswjQGpA0_-Z9Pw",
+    "handle": "@UltraMovieParlour",
+    "name": "Ultra Movie Parlour",
+    "region": "IN",
+    "crawl_mode": "uploads_fallback",
+    "fallback_to_uploads": true,
+    "playlist_keywords": ["full movie", "hindi movie", "bollywood", "classic"]
+  },
+  {
+    "channel_id": "UCxtwjNPrymSvS4UD_6HgcxQ",
+    "handle": "@NHStudioz",
+    "name": "NH Studioz",
+    "region": "IN",
+    "crawl_mode": "playlists",
+    "fallback_to_uploads": true,
+    "playlist_keywords": ["full movie", "hindi movie", "bollywood"]
+  },
+  {
+    "channel_id": "UCjBwQ6M9QyCgO5Pp-TQRFUA",
+    "handle": "@RKDDigital",
+    "name": "RKD Studios",
+    "region": "IN",
+    "crawl_mode": "uploads_fallback",
+    "fallback_to_uploads": true,
+    "playlist_keywords": ["full movie", "hindi dubbed", "south movie"]
+  },
+  {
+    "channel_id": "UCBhStnvUsWCMvAUj7UGj0Wg",
+    "handle": "@DRJRecordsMovies",
+    "name": "DRJ Records Movies",
+    "region": "IN",
+    "crawl_mode": "uploads_fallback",
+    "fallback_to_uploads": true,
+    "playlist_keywords": ["full movie", "hindi dubbed", "south movie"]
+  },
+  {
+    "channel_id": "UCt7_pnSRPKU3bu2GqmgH8gQ",
+    "handle": "@WAMIndiaMovies",
+    "name": "WAMIndia Movies",
+    "region": "IN",
+    "crawl_mode": "uploads_fallback",
+    "fallback_to_uploads": true,
+    "playlist_keywords": ["full movie", "hindi dubbed", "bollywood"]
+  },
+  {
+    "channel_id": "UCAB29sl-DN4Gq3GL1Cj_OlQ",
+    "handle": "@B4UMovies",
+    "name": "B4U Movies",
+    "region": "IN",
+    "crawl_mode": "uploads_fallback",
+    "fallback_to_uploads": true,
+    "playlist_keywords": ["full movie", "hindi movie", "bollywood"]
+  },
+  {
+    "channel_id": "UCqXO3ktBw0D0sw1z5hZFeDg",
+    "handle": "@TipsFilms",
+    "name": "Tips Films",
+    "region": "IN",
+    "crawl_mode": "playlists",
+    "fallback_to_uploads": true,
+    "playlist_keywords": ["full movie", "hindi movie", "bollywood", "punjabi movie"]
+  },
+  {
+    "channel_id": "UCWi_65E_L8tQZ34C6wVAlpQ",
+    "handle": "@IshtarMusic",
+    "name": "Venus Movies",
+    "region": "IN",
+    "crawl_mode": "playlists",
+    "fallback_to_uploads": true,
+    "playlist_keywords": ["full movie", "hindi movie", "bollywood"]
+  },
+  {
+    "channel_id": "UCX_uPA_dGf7wXjuMEaSKLJA",
+    "handle": "@AdityaMovies",
+    "name": "Aditya Movies",
+    "region": "IN",
+    "crawl_mode": "playlists",
+    "fallback_to_uploads": true,
+    "playlist_keywords": ["full movie", "telugu movie", "hindi dubbed"]
+  },
+  {
+    "channel_id": "UCoy3dQzEdq1y2zMnT4pdj3Q",
+    "handle": "@SriBalajiMovies",
+    "name": "Sri Balaji Movies",
+    "region": "IN",
+    "crawl_mode": "playlists",
+    "fallback_to_uploads": true,
+    "playlist_keywords": ["full movie", "telugu movie", "hindi dubbed"]
+  },
+  {
+    "channel_id": "UCIeNlITYK46VkR7yIuTL8GQ",
+    "handle": "@VolgaVideo",
+    "name": "Volga Video",
+    "region": "IN",
+    "crawl_mode": "playlists",
+    "fallback_to_uploads": true,
+    "playlist_keywords": ["full movie", "telugu movie", "classic"]
+  },
+  {
+    "channel_id": "UCiJfiEg1FImWsVuEu0L8X6Q",
+    "handle": "@GeethaArts",
+    "name": "Geetha Arts",
+    "region": "IN",
+    "crawl_mode": "playlists",
+    "fallback_to_uploads": true,
+    "playlist_keywords": ["full movie", "telugu movie", "hindi dubbed"]
+  },
+  {
+    "channel_id": "UCe7UKRSJM6ITMfXX-CbET0w",
+    "handle": "@EverestMarathi",
+    "name": "Everest Marathi",
+    "region": "IN",
+    "crawl_mode": "playlists",
+    "fallback_to_uploads": true,
+    "playlist_keywords": ["full movie", "marathi movie", "superhit"]
+  },
+  {
+    "channel_id": "UCNT5YLfnn2cQGIxGw8iOxJQ",
+    "handle": "@FilmandClips",
+    "name": "Film&Clips",
+    "region": "IT",
+    "crawl_mode": "uploads_fallback",
+    "fallback_to_uploads": true,
+    "playlist_keywords": ["full movie", "film completi", "film intero", "classic"]
+  },
+  {
+    "channel_id": "UCGkHFrwE8KEuOHPVsIOskAg",
+    "handle": "@Netzkino",
+    "name": "Netzkino",
+    "region": "DE",
+    "crawl_mode": "uploads_fallback",
+    "fallback_to_uploads": true,
+    "playlist_keywords": ["ganzer film", "ganze filme", "spielfilm", "full movie"]
+  },
+  {
+    "channel_id": "UCCBbsGwGocrKCPmUeu2GMhQ",
+    "handle": "@Dzango",
+    "name": "Dzango",
+    "region": "DE",
+    "crawl_mode": "uploads_fallback",
+    "fallback_to_uploads": true,
+    "playlist_keywords": ["ganzer film", "action", "western", "full movie"]
+  },
+  {
+    "channel_id": "UCxh_TkSralaVxmsLNYCXeoQ",
+    "handle": "@OdesaFilmStudio",
+    "name": "Odesa Film Studio",
+    "region": "UA",
+    "crawl_mode": "playlists",
+    "fallback_to_uploads": true,
+    "playlist_keywords": ["full movie", "фильмы", "кіно", "classic"]
+  },
+  {
+    "channel_id": "UCO4955GoiqlIB0yyybBx6KQ",
+    "handle": "@GorkyFilmStudio",
+    "name": "Gorky Film Studio",
+    "region": "RU",
+    "crawl_mode": "uploads_fallback",
+    "fallback_to_uploads": true,
+    "playlist_keywords": ["full movie", "фильмы", "сказки", "classic"]
+  },
+  {
+    "channel_id": "UCrBI3umiAJ6GcwD7jmD3AmQ",
+    "handle": "@KoreanFilmArchive",
+    "name": "Korean Film Archive (KOFA)",
+    "region": "KR",
+    "crawl_mode": "playlists",
+    "fallback_to_uploads": true,
+    "playlist_keywords": ["full movie", "영화", "classic", "korean film"]
+  }
+]

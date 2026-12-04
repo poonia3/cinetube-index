@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "youtube-legal-movie-index"
+version = "0.1.0"
+description = "Full-stack local catalog indexing legally uploaded full-length movies from verified studio YouTube channels."
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.32.0",
+    "httpx>=0.27.0",
+    "rapidfuzz>=3.9.0",
+    "python-dotenv>=1.0.1",
+    "pydantic>=2.9.0",
+    "yt-dlp>=2024.10.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3.0",
+    "playwright>=1.48.0",
+    "nodeenv>=1.9.1",
+]
+
+[tool.setuptools.packages.find]
+include = ["backend*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
